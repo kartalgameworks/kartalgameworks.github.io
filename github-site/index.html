@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Racing Star – Kartal Game Works</title>
+<meta name="description" content="Racing Star: tepeleri aş, takla at, kargonu ve çayını dökmeden teslim et. Türk klasikleri, süper araçlar ve 7 farklı dünya. Google Play'de.">
+<meta property="og:title" content="Racing Star – Google Play'de">
+<meta property="og:description" content="Tepeleri aş, takla at, çayı dökmeden teslim et!">
+<meta property="og:image" content="https://kartalgameworks.github.io/img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --mor:#24163a; --mor2:#3b2366; --turuncu:#ff9f1c; --turuncu2:#ff6b1c; --yazi:#fff6e6; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    color:var(--yazi);
+    background: radial-gradient(ellipse at top, var(--mor2) 0%, var(--mor) 60%, #120a20 100%) fixed;
+    min-height:100vh; line-height:1.5;
+  }
+  .kap { max-width:960px; margin:0 auto; padding:24px 18px 48px; text-align:center; }
+  header { display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:22px; }
+  header img { width:72px; height:72px; border-radius:18px; box-shadow:0 6px 20px rgba(0,0,0,.45); }
+  header h1 { font-size:2.2rem; letter-spacing:.5px; text-shadow:0 3px 0 rgba(0,0,0,.35); }
+  header small { display:block; font-size:.85rem; opacity:.75; font-weight:500; }
+  .kahraman { display:block; border-radius:18px; overflow:hidden;
+    box-shadow:0 14px 40px rgba(0,0,0,.55), 0 0 0 3px rgba(255,159,28,.35); transition:transform .2s; }
+  .kahraman:hover { transform:scale(1.015); }
+  .kahraman img { width:100%; display:block; }
+  .slogan { font-size:1.35rem; font-weight:700; margin:26px 0 18px; }
+  .indir {
+    display:inline-flex; align-items:center; gap:12px;
+    background:linear-gradient(180deg, var(--turuncu), var(--turuncu2));
+    color:#2a1300; text-decoration:none; font-weight:800; font-size:1.35rem;
+    padding:18px 38px; border-radius:999px;
+    box-shadow:0 6px 0 #b34700, 0 12px 30px rgba(255,107,28,.45);
+    transition:transform .1s, box-shadow .1s;
+    animation: nabiz 2.2s ease-in-out infinite;
+  }
+  .indir:hover { transform:translateY(-2px); }
+  .indir:active { transform:translateY(4px); box-shadow:0 2px 0 #b34700, 0 6px 16px rgba(255,107,28,.4); }
+  .indir svg { width:30px; height:30px; flex:none; }
+  @keyframes nabiz { 0%,100% { filter:brightness(1); } 50% { filter:brightness(1.12); } }
+  .alt-not { margin-top:12px; font-size:.9rem; opacity:.75; }
+  .ozellikler { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin:36px 0; text-align:left; }
+  .ozellik { background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); border-radius:14px; padding:16px; }
+  .ozellik b { display:block; font-size:1.05rem; margin-bottom:4px; }
+  .ozellik span { font-size:.92rem; opacity:.85; }
+  .galeri { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; }
+  .galeri img { width:100%; border-radius:12px; box-shadow:0 8px 24px rgba(0,0,0,.45); display:block; }
+  .ikinci { margin-top:34px; }
+  footer { margin-top:44px; font-size:.85rem; opacity:.7; }
+  footer a { color:var(--yazi); }
+  @media (max-width:520px) {
+    header h1 { font-size:1.7rem; }
+    header img { width:58px; height:58px; }
+    .slogan { font-size:1.15rem; }
+    .indir { font-size:1.15rem; padding:16px 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="kap">
+  <header>
+    <img src="img/ikon.png" alt="Racing Star ikonu">
+    <h1>Racing Star<small>Kartal Game Works</small></h1>
+  </header>
+
+  <a class="kahraman" href="https://play.google.com/store/apps/details?id=com.ruzgarkervani.game" aria-label="Racing Star'ı Google Play'den indir">
+    <img src="img/hero.jpg" alt="Racing Star: Sarı Dolmuş ve süper araç tepelerde">
+  </a>
+
+  <p class="slogan">Tepeleri aş, takla at, çayı dökmeden teslim et! ☕</p>
+
+  <a class="indir" href="https://play.google.com/store/apps/details?id=com.ruzgarkervani.game">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 20h14v-2H5v2zM12 2l-1.41 1.41L11 3.83V15.2l-4.6-4.6L5 12l7 7 7-7-1.4-1.4-4.6 4.6V3.83l.41-.42L12 2z"/></svg>
+    Google Play'den İndir
+  </a>
+  <p class="alt-not">Android · Get it on Google Play</p>
+
+  <div class="ozellikler">
+    <div class="ozellik"><b>🚐 Türk klasikleri</b><span>Sarı Dolmuş, Durak Durak otobüsü, Emektar pikap, siyah duman ve korna.</span></div>
+    <div class="ozellik"><b>☕ Kırılgan kargo</b><span>İnce belli bardaklarda çay taşı; ne kadar az dökersen o kadar çok kazan.</span></div>
+    <div class="ozellik"><b>🌋 7 farklı dünya</b><span>Çayır, çöl, buzul, kristal kraterler, orman, şehir ve volkan.</span></div>
+    <div class="ozellik"><b>🏎️ Süper araçlar ve takla</b><span>Nitroyu yak, rampalardan uç, havada takla atıp kombo yap.</span></div>
+  </div>
+
+  <div class="galeri">
+    <img src="img/ekran1.jpg" alt="Türk klasikleri yollarda" loading="lazy">
+    <img src="img/ekran2.jpg" alt="Takla at, nitroyu yak" loading="lazy">
+  </div>
+
+  <div class="ikinci">
+    <a class="indir" href="https://play.google.com/store/apps/details?id=com.ruzgarkervani.game">Hemen Oyna</a>
+  </div>
+
+  <footer>
+    <p>© 2026 Kartal Game Works ·
+      <a href="https://sites.google.com/view/racingstar-privacy/ana-sayfa">Gizlilik Politikası</a> ·
+      <a href="mailto:ddgjdggbhcng@gmail.com">İletişim</a></p>
+  </footer>
+</div>
+</body>
+</html>
